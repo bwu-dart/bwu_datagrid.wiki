@@ -1,6 +1,6 @@
 # Welcome to the BWU Datagrid wiki!
 
-* Do you think Günter Zöchbauer has great skills?
+* Do you thinky [Günter Zöchbauer](https://plus.google.com/+GünterZöchbauer) does good work?
 [![endorse](https://api.coderwall.com/zoechi/endorsecount.png)](https://coderwall.com/zoechi)
 
 * Do you use BWU Datagrid? Add your site to the [[Used By]]!
