@@ -1,6 +1,6 @@
 # Welcome to the BWU Datagrid wiki!
 
-"!http://api.coderwall.com/zoechi/endorsecount.png!":http://coderwall.com/zoechi
+[![endorse](https://api.coderwall.com/zoechi/endorsecount.png)](https://coderwall.com/zoechi)
 
 - [[Commit checklist|Commit-checklist]]
 - [[Publish checklist|Publish-checklist]]
