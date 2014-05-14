@@ -6,9 +6,6 @@
   - remove pushed tags (`git tag -d x.x.x`, `git push origin :refs/tags/x.x.x`)
 - `pub publish`
 - increment version in pubspec.yaml and add `-dev` suffix 
-
-<!--  - change polymer_elements or polymer_ui_elements dependency to `git:` -->
-
   - commit pubspec.yaml updates
 - check all open issues are still relevant
 - move all open issues from milestone `current` to `next`
