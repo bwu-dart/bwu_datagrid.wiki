@@ -1,4 +1,5 @@
-- [1 simple](http://bwu-dart.github.io/bwu_datagrid/example/01_simple.html)
-- [2 formatters](http://bwu-dart.github.io/bwu_datagrid/example/02_formatters.html)
-- [3 editing](http://bwu-dart.github.io/bwu_datagrid/example/02_editing.html)
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/01_simple.html" target="_blank">1 simple</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/02_formatters.html" target="_blank">2 formatters</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03_editing.html" target="_blank">3 editing</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">autotooltips</a>
 - more coming soon
