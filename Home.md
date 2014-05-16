@@ -7,6 +7,8 @@
 
 * Want to show your appreciation?  Hit [Donate!](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6SMG8FKRCXX48) :+1: 
 
+## [[Examples]]
+
 ## Documentation
 
 * TODO
