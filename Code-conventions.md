@@ -47,7 +47,7 @@ Use default Dart style guide for source code and dartdoc comments.
 ### Dart code
 
 #### Copyright header
-If we change a file copied from JS polymer-elements we replace the file header to:
+If we change a file copied from JS SlickGrid we replace the file header to:
 ```
 // Copyright (c) 2013, the bwu_datagrid project authors.  Please see 
 // the AUTHORS file for details. All rights reserved. Use of this source code is 
