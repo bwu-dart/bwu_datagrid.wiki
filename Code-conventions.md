@@ -16,7 +16,7 @@ TODO
 - Each custom element is put in its distinct subdirectory in [package]/lib as it is in the JS polymer-elements/polymer-ui-elements.
 - Sometimes such a directory may contain additional custom elements if they are closely related as it's the case in some the JS polymer-elements.
 - All related source files (.dart, .html) and related asset files (.css, .png, ...) go into the elements subdirectory as well.
-- Shared assets go into the [package]/lib/asset directory. (This is meant to use the asset files support of pub serve. I couldn't get this working yet, so the lib directory may not be the correct place for the asset directory and may be moved when this is resolved)
+- Shared assets go into the [package]/lib/asset directory. 
 
 ### Examples
 - The example pages for the custom elements go into the [package]/example directory.
