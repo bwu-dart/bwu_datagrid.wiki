@@ -1,5 +1,6 @@
 - <a href="http://bwu-dart.github.io/bwu_datagrid/example/01_simple.html" target="_blank">1 simple</a>
 - <a href="http://bwu-dart.github.io/bwu_datagrid/example/02_formatters.html" target="_blank">2 formatters</a>
 - <a href="http://bwu-dart.github.io/bwu_datagrid/example/03_editing.html" target="_blank">3 editing</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03a_compound_editors.html" target="_blank">3a compound editors</a>
 - <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">autotooltips</a>
 - more coming soon
