@@ -1,7 +1,8 @@
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/01_simple.html" target="_blank">1 simple</a>
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/02_formatters.html" target="_blank">2 formatters</a>
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03_editing.html" target="_blank">3 editing</a>
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03a_compound_editors.html" target="_blank">3a compound editors</a>
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03b_editing_with_undo.html" target="_blank">3b editing with undo</a>
-- <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">autotooltips</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/01_simple.html" target="_blank">Basic use with minimal configuration (1 simple)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/02_formatters.html" target="_blank">Adding some formatting (2 formatters)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/07_events.html" target="_blank">Handling events and context menu (7 events)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03_editing.html" target="_blank">Making it editable (3 editing)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03a_compound_editors.html" target="_blank">Writing compund editors (3a compound editors)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/03b_editing_with_undo.html" target="_blank">Implementing undo (3b editing with undo)</a>
+- <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips (autotooltips)</a>
 - more coming soon
