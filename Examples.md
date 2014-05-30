@@ -9,7 +9,7 @@ Description | internal name
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e03b_editing_with_undo.html" target="_blank">Implementing undo</a> | 3b editing with undo
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/composite_editor_item_details.html" target="_blank">Using a CompositeEditor to implement detached item edit form</a> | composite editor item details
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/totals_via_data_provider.html" target="_blank">Implementing a totals row via a data provider</a> | totals via data provider
-<a href="http://bwu-dart.github.io/bwu_datagrid/example/e04_model.html" target="_blank">(most comprehensive) Using filtered data view to drive the grid</a> | 04 model
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/e04_model.html" target="_blank">(most comprehensive) Using filtered data view to drive the grid (has still a few issues)</a> | 04 model
 
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | autotooltips
 more coming soon |
