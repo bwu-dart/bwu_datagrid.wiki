@@ -11,6 +11,5 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/totals_via_data_provider.html" target="_blank">Implementing a totals row via a data provider</a> | <sub>totals via data provider</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e04_model.html" target="_blank">(most comprehensive) Using filtered data view to drive the grid</a> | <sub>04 model</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e05_collapsible.html" target="_blank">Adding tree functionality (expand/collapse) to the grid</a> | <sub>05 collapsing</sub>
-
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
