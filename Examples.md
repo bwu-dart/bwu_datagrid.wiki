@@ -12,6 +12,7 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e04_model.html" target="_blank">(most comprehensive) Using filtered data view to drive the grid</a> | <sub>04 model</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e05_collapsing.html" target="_blank">Adding tree functionality (expand/collapse) to the grid</a> | <sub>05 collapsing</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e08_alternative_display.html" target="_blank">Using pre-compiled micro-templates to render cells</a> | <sub>08 alternative display</sub>
-<a href="http://bwu-dart.github.io/bwu_datagrid/example/e08_row_reordering.html" target="_blank">Row selection & reordering</a> | <sub>09 row reordering</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/e09_row_reordering.html" target="_blank">Row selection & reordering</a> | <sub>09 row reordering</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/e10_async_post_render.html" target="_blank">Using background post-rendering to add graphs</a> | <sub>10 async post render</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
