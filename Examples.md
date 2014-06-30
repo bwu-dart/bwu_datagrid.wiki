@@ -14,5 +14,6 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e08_alternative_display.html" target="_blank">Using pre-compiled micro-templates to render cells</a> | <sub>08 alternative display</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e09_row_reordering.html" target="_blank">Row selection & reordering</a> | <sub>09 row reordering</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e10_async_post_render.html" target="_blank">Using background post-rendering to add graphs</a> | <sub>10 async post render</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/e11_autoheight.html" target="_blank">No vertical scrolling (auto-height)</a> | <sub>11 autoheight</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
