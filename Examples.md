@@ -16,5 +16,6 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e10_async_post_render.html" target="_blank">Using background post-rendering to add graphs</a> | <sub>10 async post render</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e11_autoheight.html" target="_blank">No vertical scrolling (auto-height)</a> | <sub>11 autoheight</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e12_fillbrowser.html" target="_blank">Filling the whole window</a> | <sub>12 fillbrowser</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/e13_get_item_sorting.html" target="_blank">Sorting by an index, getItem method</a> | <sub>13 getItem sorting</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
