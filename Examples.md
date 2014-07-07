@@ -17,5 +17,8 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e11_autoheight.html" target="_blank">No vertical scrolling (auto-height)</a> | <sub>11 autoheight</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e12_fillbrowser.html" target="_blank">Filling the whole window</a> | <sub>12 fillbrowser</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/e13_get_item_sorting.html" target="_blank">Sorting by an index, getItem method</a> | <sub>13 getItem sorting</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/header_row.html" target="_blank">Using fixed header row for quick filters</a> | <sub>header row</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/checkbox_row_select.html" target="_blank">Plugin: Checkbox row selectors with Checkbox SelectColumn plugin</a> | <sub>checkbox row select</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/spreadsheet.html" target="_blank">Spreadsheet: cell range selection, copy'n'paste and Excel-style formula editor</a> | <sub>spreadsheet</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
