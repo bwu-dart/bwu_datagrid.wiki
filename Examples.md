@@ -20,5 +20,6 @@ Description | <sub>internal name</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/header_row.html" target="_blank">Using fixed header row for quick filters</a> | <sub>header row</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/checkbox_row_select.html" target="_blank">Plugin: Checkbox row selectors with Checkbox SelectColumn plugin</a> | <sub>checkbox row select</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/spreadsheet.html" target="_blank">Spreadsheet: cell range selection, copy'n'paste and Excel-style formula editor</a> | <sub>spreadsheet</sub>
+<a href="http://bwu-dart.github.io/bwu_datagrid/example/grouping.html" target="_blank">Interactive grouping and aggregates</a> | <sub>grouping</sub>
 <a href="http://bwu-dart.github.io/bwu_datagrid/example/autotooltips.html" target="_blank">Plugin: Auto tooltips</a> | <sub>autotooltips</sub>
 more coming soon |
