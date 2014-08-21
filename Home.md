@@ -10,7 +10,7 @@
 ## [[Examples]]
 
 ## Documentation
-* [DartDoc](http://bwu-dart.github.io/bwu_datagrid/dartdoc)
+* [DartDoc](http://www.dartdocs.org/documentation/bwu_datagrid/latest/index.html)
 * TODO
 
 ## development [[Checklists]]
