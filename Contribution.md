@@ -10,3 +10,5 @@ The biggest missing part is better tests and testing automation, which is what I
 
 I'm not very experienced in managing open source projects. 
 Suggestions how to improve the "process" and the experience for contributors are highly appreciated.
+
+If you would like to have your name added to the `AUTHORS` file, please just add the entry yourself.
