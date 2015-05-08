@@ -22,5 +22,6 @@ In overall the plan is:
 - check what features were added to SlickGrid since I started porting it to Dart and add them to BWU Datagrid
 - check what bugs were fixed in SlickGrid - " - ...
 - attempt to make Version 1.0 
+- Improve documentation.
 - find nice SlickGrid add-ons and port them to Dart
 - find SlickGrid forks and check what cool features they added and validate if it makes sense to add them to BWU Datagrid.
